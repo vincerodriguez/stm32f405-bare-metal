@@ -59,6 +59,8 @@ SECTIONS
 		*(COMMON)
 		. = ALIGN(4);
 		_ebss = .;
+		end = .;
+		_end = .;
 	} > RAM
 }
 
